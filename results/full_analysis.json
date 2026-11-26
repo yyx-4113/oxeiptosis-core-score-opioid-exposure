@@ -1,0 +1,647 @@
+{
+  "status": "EXPLORATORY_UNREGISTERED",
+  "primary_family_size": 8,
+  "analysis_plan_note": "Pilot (pilot_core_score.py, status EXPLORATORY_NOT_PREREGISTERED) preceded this script and identified the NAc signal. The eight-test family, covariate-adjusted OLS as primary model, inclusion of BA9 in the same family, and the supplementary DE/cell-type/NRF2 analyses were fixed after that pilot. The original protocol specified Mann-Whitney U as primary and OLS as sensitivity. All results here are therefore exploratory/post hoc; no preregistration timestamp exists.",
+  "sample_order_note": "Within GSE174409 each region, samples HN1-HN20 / HBA1-HBA40 are exposed and the following 20 are controls; exposure is perfectly collinear with column order. Region assignment is now asserted against !Sample_source_name_ch1. Unmeasured processing-order drift cannot be separated from exposure in this dataset.",
+  "primary": [
+    {
+      "beta_exposed": -0.657600201146503,
+      "se": 0.19924749018156804,
+      "p": 0.0022735481987204947,
+      "ci95_low": -1.0625198190633307,
+      "ci95_high": -0.2526805832296753,
+      "n": 40,
+      "r2": 0.411955632846319,
+      "adj_r2": 0.3254785200296012,
+      "cohort": "GSE174409",
+      "region": "NAc",
+      "set": "core3",
+      "model": "score ~ exposed + age + sex + pmi + rin",
+      "q_bh_8tests": 0.009670524598834957
+    },
+    {
+      "beta_exposed": -0.46115890852845093,
+      "se": 0.1407023225473429,
+      "p": 0.0024176311497087393,
+      "ci95_low": -0.7471004309735392,
+      "ci95_high": -0.17521738608336268,
+      "n": 40,
+      "r2": 0.4267965353257499,
+      "adj_r2": 0.34250190816777204,
+      "cohort": "GSE174409",
+      "region": "NAc",
+      "set": "core4",
+      "model": "score ~ exposed + age + sex + pmi + rin",
+      "q_bh_8tests": 0.009670524598834957
+    },
+    {
+      "beta_exposed": -0.1495892169976169,
+      "se": 0.23433199162793225,
+      "p": 0.5275132437668407,
+      "ci95_low": -0.6258091203409678,
+      "ci95_high": 0.326630686345734,
+      "n": 40,
+      "r2": 0.24171314263866828,
+      "adj_r2": 0.13020036949729608,
+      "cohort": "GSE174409",
+      "region": "DLPFC",
+      "set": "core3",
+      "model": "score ~ exposed + age + sex + pmi + rin",
+      "q_bh_8tests": 0.5378075384202459
+    },
+    {
+      "beta_exposed": -0.10138947265709439,
+      "se": 0.1628913669085665,
+      "p": 0.5378075384202459,
+      "ci95_low": -0.4324245586722866,
+      "ci95_high": 0.22964561335809783,
+      "n": 40,
+      "r2": 0.23165587043346092,
+      "adj_r2": 0.11866408667367578,
+      "cohort": "GSE174409",
+      "region": "DLPFC",
+      "set": "core4",
+      "model": "score ~ exposed + age + sex + pmi + rin",
+      "q_bh_8tests": 0.5378075384202459
+    },
+    {
+      "beta_exposed": -0.5149072483468745,
+      "se": 0.2164537763584473,
+      "p": 0.022954643566672445,
+      "ci95_low": -0.954331775831885,
+      "ci95_high": -0.07548272086186403,
+      "n": 41,
+      "r2": 0.1580693204843696,
+      "adj_r2": 0.03779350912499391,
+      "cohort": "GSE182321",
+      "region": "BA9",
+      "set": "core3",
+      "model": "score ~ exposed + age + sex + pmi + rin",
+      "q_bh_8tests": 0.06121238284445985
+    },
+    {
+      "beta_exposed": -0.35016441995620945,
+      "se": 0.18991934832368532,
+      "p": 0.07369898611009494,
+      "ci95_low": -0.7357211947162614,
+      "ci95_high": 0.03539235480384256,
+      "n": 41,
+      "r2": 0.1399802048136779,
+      "adj_r2": 0.017120234072774743,
+      "cohort": "GSE182321",
+      "region": "BA9",
+      "set": "core4",
+      "model": "score ~ exposed + age + sex + pmi + rin",
+      "q_bh_8tests": 0.14739797222018988
+    },
+    {
+      "mean_exposed": -0.2924385313943999,
+      "mean_control": 0.2924385313944,
+      "delta_control_minus_exposed": 0.5848770627887999,
+      "hodges_lehmann_control_minus_exposed": 0.2210575731415763,
+      "U": 5.0,
+      "p": 0.4857142857142857,
+      "n_exposed": 4,
+      "n_control": 4,
+      "cohort": "GSE117319",
+      "region": "rat_microglia",
+      "set": "core3",
+      "model": "Mann-Whitney U on log2(FPKM+1), n=4 per group (descriptive, underpowered)",
+      "q_bh_8tests": 0.5378075384202459
+    },
+    {
+      "mean_exposed": -0.2801462484916753,
+      "mean_control": 0.280146248491675,
+      "delta_control_minus_exposed": 0.5602924969833503,
+      "hodges_lehmann_control_minus_exposed": 0.2012690686417823,
+      "U": 4.0,
+      "p": 0.34285714285714286,
+      "n_exposed": 4,
+      "n_control": 4,
+      "cohort": "GSE117319",
+      "region": "rat_microglia",
+      "set": "core4",
+      "model": "Mann-Whitney U on log2(FPKM+1), n=4 per group (descriptive, underpowered)",
+      "q_bh_8tests": 0.5378075384202459
+    }
+  ],
+  "baseline": [
+    {
+      "stratum": "GSE174409_NAc",
+      "group": "control",
+      "n": 20,
+      "age_mean": 47.3,
+      "age_sd": 9.492933660027557,
+      "male_fraction": 0.5,
+      "pmi_mean": 15.73,
+      "rin_mean": 8.025,
+      "ph_mean": 6.6315,
+      "white_fraction": 0.65
+    },
+    {
+      "stratum": "GSE174409_NAc",
+      "group": "exposed",
+      "n": 20,
+      "age_mean": 46.9,
+      "age_sd": 7.268533479827167,
+      "male_fraction": 0.5,
+      "pmi_mean": 16.01999975,
+      "rin_mean": 7.779999999999999,
+      "ph_mean": 6.422500000000001,
+      "white_fraction": 0.95
+    },
+    {
+      "stratum": "GSE174409_DLPFC",
+      "group": "control",
+      "n": 20,
+      "age_mean": 47.3,
+      "age_sd": 9.492933660027557,
+      "male_fraction": 0.5,
+      "pmi_mean": 15.73,
+      "rin_mean": 8.025,
+      "ph_mean": 6.6315,
+      "white_fraction": 0.65
+    },
+    {
+      "stratum": "GSE174409_DLPFC",
+      "group": "exposed",
+      "n": 20,
+      "age_mean": 46.9,
+      "age_sd": 7.268533479827167,
+      "male_fraction": 0.5,
+      "pmi_mean": 16.01999975,
+      "rin_mean": 7.779999999999999,
+      "ph_mean": 6.422500000000001,
+      "white_fraction": 0.95
+    },
+    {
+      "stratum": "GSE182321_BA9",
+      "group": "control",
+      "n": 14,
+      "age_mean": 54.857142857142854,
+      "age_sd": 14.633245304165039,
+      "male_fraction": 0.8571428571428571,
+      "pmi_mean": 29.103571427857144,
+      "rin_mean": 7.078571428571428,
+      "ph_mean": 6.560000000000001,
+      "white_fraction": 0.5714285714285714
+    },
+    {
+      "stratum": "GSE182321_BA9",
+      "group": "exposed",
+      "n": 27,
+      "age_mean": 39.148148148148145,
+      "age_sd": 13.157927425360507,
+      "male_fraction": 0.5555555555555556,
+      "pmi_mean": 26.059876543703698,
+      "rin_mean": 7.192592592592592,
+      "ph_mean": 6.629629629629631,
+      "white_fraction": 0.8148148148148148
+    }
+  ],
+  "nac_mwu_sensitivity": [
+    {
+      "mean_exposed": -0.3609397557769534,
+      "mean_control": 0.3609397557769538,
+      "delta_control_minus_exposed": 0.7218795115539072,
+      "hodges_lehmann_control_minus_exposed": 0.7930570108208949,
+      "U": 74.0,
+      "p": 0.0006868221882035613,
+      "n_exposed": 20,
+      "n_control": 20,
+      "set": "core3",
+      "stratum": "GSE174409_NAc",
+      "note": "post hoc sensitivity reproducing the original protocol's primary test"
+    },
+    {
+      "mean_exposed": -0.25140265726537203,
+      "mean_control": 0.25140265726537225,
+      "delta_control_minus_exposed": 0.5028053145307443,
+      "hodges_lehmann_control_minus_exposed": 0.5838566287080329,
+      "U": 84.0,
+      "p": 0.001782375537505441,
+      "n_exposed": 20,
+      "n_control": 20,
+      "set": "core4",
+      "stratum": "GSE174409_NAc",
+      "note": "post hoc sensitivity reproducing the original protocol's primary test"
+    }
+  ],
+  "region_interaction_paired": [
+    {
+      "beta_exposed": 0.508010984148886,
+      "se": 0.22406677115113666,
+      "p": 0.029849926021883258,
+      "ci95_low": 0.052652518756438726,
+      "ci95_high": 0.9633694495413333,
+      "n": 40,
+      "r2": 0.1934517676592934,
+      "adj_r2": 0.07484173349154244,
+      "set": "core3",
+      "contrast": "DLPFC minus NAc score",
+      "interpretation": "negative beta = stronger exposure effect in NAc"
+    },
+    {
+      "beta_exposed": 0.35976943587135646,
+      "se": 0.16297797929219568,
+      "p": 0.03413037903630706,
+      "ci95_low": 0.02855833231509497,
+      "ci95_high": 0.690980539427618,
+      "n": 40,
+      "r2": 0.22935939556979745,
+      "adj_r2": 0.11602989491829718,
+      "set": "core4",
+      "contrast": "DLPFC minus NAc score",
+      "interpretation": "negative beta = stronger exposure effect in NAc"
+    }
+  ],
+  "gene_level_nac": [
+    {
+      "beta_exposed": -0.26497005363293036,
+      "se": 0.045601061530495215,
+      "p": 1.5173681788671498e-06,
+      "ci95_low": -0.3576425605473387,
+      "ci95_high": -0.17229754671852202,
+      "n": 40,
+      "r2": 0.5683295914355856,
+      "adj_r2": 0.5048486489996423,
+      "gene": "KEAP1",
+      "cohort": "GSE174409_NAc",
+      "q_bh_4genes": 6.069472715468599e-06
+    },
+    {
+      "beta_exposed": -0.12145227236851193,
+      "se": 0.04638984591544827,
+      "p": 0.01310821694254924,
+      "ci95_low": -0.2157277820182767,
+      "ci95_high": -0.02717676271874718,
+      "n": 40,
+      "r2": 0.3751256225936471,
+      "adj_r2": 0.2832323317985953,
+      "gene": "PGAM5",
+      "cohort": "GSE174409_NAc",
+      "q_bh_4genes": 0.02621643388509848
+    },
+    {
+      "beta_exposed": 0.009975997983463533,
+      "se": 0.05392767470822982,
+      "p": 0.8543371670592406,
+      "ci95_low": -0.09961822284260852,
+      "ci95_high": 0.11957021880953558,
+      "n": 40,
+      "r2": 0.13234885059350288,
+      "adj_r2": 0.004753093327841573,
+      "gene": "AIFM1",
+      "cohort": "GSE174409_NAc",
+      "q_bh_4genes": 0.8543371670592406
+    },
+    {
+      "beta_exposed": 0.03352498945852575,
+      "se": 0.08830819783762317,
+      "p": 0.7065764776790652,
+      "ci95_low": -0.14593886072472678,
+      "ci95_high": 0.21298883964177828,
+      "n": 40,
+      "r2": 0.0435612574075005,
+      "adj_r2": -0.09709149885610224,
+      "gene": "NFE2L2",
+      "cohort": "GSE174409_NAc",
+      "q_bh_4genes": 0.8543371670592406
+    }
+  ],
+  "sensitivity_nac_extended_covariates": [
+    {
+      "set": "core3",
+      "beta_exposed": -0.43829473716494444,
+      "se": 0.20208675140754817,
+      "p": 0.03788415373738784,
+      "ci95_low": -0.8504533839992072,
+      "ci95_high": -0.026136090330681594,
+      "n": 40,
+      "r2": 0.5810579476903366,
+      "adj_r2": 0.4729438696749396
+    },
+    {
+      "set": "core4",
+      "beta_exposed": -0.23568960776874393,
+      "se": 0.13919518743832604,
+      "p": 0.10043894427736157,
+      "ci95_low": -0.5195800642228783,
+      "ci95_high": 0.048200848685390485,
+      "n": 40,
+      "r2": 0.6114842672589793,
+      "adj_r2": 0.5112221426806514
+    }
+  ],
+  "celltype_corr_nac_core3": [
+    {
+      "stratum": "GSE174409_NAc",
+      "panel": "neuron",
+      "genes": [
+        "ENSG00000067715",
+        "ENSG00000132639",
+        "ENSG00000167281",
+        "ENSG00000078018"
+      ],
+      "rho": 0.4975609756097562,
+      "p": 0.0010883209329334348,
+      "q_bh_panel": 0.0021766418658668695
+    },
+    {
+      "stratum": "GSE174409_NAc",
+      "panel": "microglia",
+      "genes": [
+        "ENSG00000168329",
+        "ENSG00000169313",
+        "ENSG00000183160"
+      ],
+      "rho": 0.6637898686679176,
+      "p": 3.0252550464914395e-06,
+      "q_bh_panel": 1.2101020185965758e-05
+    },
+    {
+      "stratum": "GSE174409_NAc",
+      "panel": "astrocyte",
+      "genes": [
+        "ENSG00000131095",
+        "ENSG00000171885",
+        "ENSG00000079215"
+      ],
+      "rho": -0.21669793621013136,
+      "p": 0.17924559143351124,
+      "q_bh_panel": 0.17924559143351124
+    },
+    {
+      "stratum": "GSE174409_NAc",
+      "panel": "oligodendrocyte",
+      "genes": [
+        "ENSG00000197971",
+        "ENSG00000123560"
+      ],
+      "rho": 0.22889305816135086,
+      "p": 0.15540897048875552,
+      "q_bh_panel": 0.17924559143351124
+    }
+  ],
+  "nrf2_target_corr_nac_core3": [
+    {
+      "stratum": "GSE174409_NAc",
+      "gene": "HMOX1",
+      "rho": -0.18949343339587246,
+      "p": 0.24155621676445446,
+      "q_bh": 0.43388038988678845
+    },
+    {
+      "stratum": "GSE174409_NAc",
+      "gene": "NQO1",
+      "rho": -0.024953095684803007,
+      "p": 0.8785271998627115,
+      "q_bh": 0.8785271998627115
+    },
+    {
+      "stratum": "GSE174409_NAc",
+      "gene": "GCLC",
+      "rho": 0.03489681050656661,
+      "p": 0.830723930988654,
+      "q_bh": 0.8785271998627115
+    },
+    {
+      "stratum": "GSE174409_NAc",
+      "gene": "GCLM",
+      "rho": 0.1782363977485929,
+      "p": 0.2711752436792428,
+      "q_bh": 0.43388038988678845
+    },
+    {
+      "stratum": "GSE174409_NAc",
+      "gene": "CAT",
+      "rho": 0.0851782363977486,
+      "p": 0.6012643233419837,
+      "q_bh": 0.8016857644559782
+    },
+    {
+      "stratum": "GSE174409_NAc",
+      "gene": "GPX1",
+      "rho": 0.7163227016885554,
+      "p": 2.019995766070604e-07,
+      "q_bh": 8.079983064282416e-07
+    },
+    {
+      "stratum": "GSE174409_NAc",
+      "gene": "TXN",
+      "rho": 0.728142589118199,
+      "p": 1.0099669167112818e-07,
+      "q_bh": 8.079735333690254e-07
+    },
+    {
+      "stratum": "GSE174409_NAc",
+      "gene": "PRDX1",
+      "rho": 0.4701688555347093,
+      "p": 0.0022036505143430067,
+      "q_bh": 0.0058764013715813515
+    }
+  ],
+  "nac_confounder_adjusted_models": [
+    {
+      "model": "base",
+      "formula": "y ~ exposed + age + sex + pmi + rin",
+      "beta_exposed": -0.657600201146503,
+      "se": 0.19924749018156804,
+      "p": 0.0022735481987204947,
+      "ci95_low": -1.0625198190633307,
+      "ci95_high": -0.2526805832296753,
+      "n": 40,
+      "adj_r2": 0.3254785200296012
+    },
+    {
+      "model": "plus_celltype_markers",
+      "formula": "y ~ exposed + age + sex + pmi + rin + neuron + microglia + astrocyte + oligodendrocyte",
+      "beta_exposed": -0.3478099119258887,
+      "se": 0.160347525972451,
+      "p": 0.03812926129367235,
+      "ci95_low": -0.6752832476554728,
+      "ci95_high": -0.02033657619630469,
+      "n": 40,
+      "adj_r2": 0.6438303877529865
+    },
+    {
+      "model": "plus_nrf2_panel",
+      "formula": "y ~ exposed + age + sex + pmi + rin + nrf2_panel",
+      "beta_exposed": -0.6639275625828204,
+      "se": 0.16855822319993574,
+      "p": 0.0004000871384692551,
+      "ci95_low": -1.0068618461939696,
+      "ci95_high": -0.3209932789716711,
+      "n": 40,
+      "adj_r2": 0.5173105755221294
+    },
+    {
+      "model": "plus_both",
+      "formula": "y ~ exposed + age + sex + pmi + rin + neuron + microglia + astrocyte + oligodendrocyte + nrf2_panel",
+      "beta_exposed": -0.41838962695058135,
+      "se": 0.13964711798653923,
+      "p": 0.005553659728909579,
+      "ci95_low": -0.7040000520950545,
+      "ci95_high": -0.13277920180610825,
+      "n": 40,
+      "adj_r2": 0.735879390062461
+    }
+  ],
+  "celltype_corr_ba9_core3": [
+    {
+      "stratum": "GSE182321_BA9",
+      "panel": "neuron",
+      "genes": [
+        "SYT1",
+        "SNAP25",
+        "RBFOX3",
+        "MAP2"
+      ],
+      "rho": 0.14843205574912893,
+      "p": 0.3543518205310868
+    },
+    {
+      "stratum": "GSE182321_BA9",
+      "panel": "microglia",
+      "genes": [
+        "CX3CR1",
+        "P2RY12",
+        "TMEM119",
+        "AIF1"
+      ],
+      "rho": 0.11062717770034845,
+      "p": 0.4910930190150837
+    },
+    {
+      "stratum": "GSE182321_BA9",
+      "panel": "astrocyte",
+      "genes": [
+        "GFAP",
+        "AQP4",
+        "SLC1A3"
+      ],
+      "rho": -0.03013937282229966,
+      "p": 0.8516133105447516
+    },
+    {
+      "stratum": "GSE182321_BA9",
+      "panel": "oligodendrocyte",
+      "genes": [
+        "MBP",
+        "PLP1",
+        "MOG"
+      ],
+      "rho": -0.07770034843205577,
+      "p": 0.6291880557436493
+    }
+  ],
+  "nrf2_target_corr_ba9_core3": [
+    {
+      "stratum": "GSE182321_BA9",
+      "gene": "HMOX1",
+      "rho": -0.16689895470383279,
+      "p": 0.2969653549788871,
+      "q_bh": 0.668172048702496
+    },
+    {
+      "stratum": "GSE182321_BA9",
+      "gene": "NQO1",
+      "rho": -0.019860627177700353,
+      "p": 0.9019096664940706,
+      "q_bh": 0.9586161564772357
+    },
+    {
+      "stratum": "GSE182321_BA9",
+      "gene": "GCLC",
+      "rho": 0.4573170731707317,
+      "p": 0.0026465328653727674,
+      "q_bh": 0.023818795788354906
+    },
+    {
+      "stratum": "GSE182321_BA9",
+      "gene": "GCLM",
+      "rho": 0.17491289198606275,
+      "p": 0.27403743786530255,
+      "q_bh": 0.668172048702496
+    },
+    {
+      "stratum": "GSE182321_BA9",
+      "gene": "SOD2",
+      "rho": 0.008362369337979096,
+      "p": 0.9586161564772357,
+      "q_bh": 0.9586161564772357
+    },
+    {
+      "stratum": "GSE182321_BA9",
+      "gene": "CAT",
+      "rho": 0.03763066202090593,
+      "p": 0.8153072788059138,
+      "q_bh": 0.9586161564772357
+    },
+    {
+      "stratum": "GSE182321_BA9",
+      "gene": "GPX1",
+      "rho": 0.03623693379790941,
+      "p": 0.8220354691493817,
+      "q_bh": 0.9586161564772357
+    },
+    {
+      "stratum": "GSE182321_BA9",
+      "gene": "TXN",
+      "rho": 0.06655052264808363,
+      "p": 0.6793048795441314,
+      "q_bh": 0.9586161564772357
+    },
+    {
+      "stratum": "GSE182321_BA9",
+      "gene": "PRDX1",
+      "rho": 0.2966898954703833,
+      "p": 0.059612159618537434,
+      "q_bh": 0.26825471828341846
+    }
+  ],
+  "ba9_imbalance_sensitivity": [
+    {
+      "set": "core3",
+      "model_quadratic_age": "y ~ exposed + age + age2 + sex + pmi + rin",
+      "beta_quadratic": -0.477026846535896,
+      "p_quadratic": 0.040449867453500675,
+      "ci95_low_quadratic": -0.9320610997871841,
+      "ci95_high_quadratic": -0.021992593284607842,
+      "n_quadratic": 41,
+      "beta_age_sex_matched": -0.571068386728804,
+      "p_age_sex_matched": 0.09745811858177911,
+      "ci95_low_matched": -1.2696248191632384,
+      "ci95_high_matched": 0.12748804570563033,
+      "n_matched": 14
+    },
+    {
+      "set": "core4",
+      "model_quadratic_age": "y ~ exposed + age + age2 + sex + pmi + rin",
+      "beta_quadratic": -0.2886933540550146,
+      "p_quadratic": 0.14321513213613513,
+      "ci95_low_quadratic": -0.680198672915321,
+      "ci95_high_quadratic": 0.10281196480529176,
+      "n_quadratic": 41,
+      "beta_age_sex_matched": -0.1969273265717157,
+      "p_age_sex_matched": 0.5350224152704184,
+      "ci95_low_matched": -0.8875970506931021,
+      "ci95_high_matched": 0.4937423975496707,
+      "n_matched": 14
+    }
+  ],
+  "de_nac_unadjusted_descriptive": {
+    "n_genes_tested": 15042,
+    "n_q05": 1280,
+    "n_q05_and_abs_lfc_gt_0.5": 165,
+    "n_up": 37,
+    "n_down": 128
+  },
+  "de_nac_adjusted_descriptive": {
+    "n_genes_tested": 15042,
+    "n_q05": 1620,
+    "n_q05_and_abs_lfc_gt_0.5": 216,
+    "n_up": 45,
+    "n_down": 171
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "status": "EXPLORATORY_NOT_PREREGISTERED",
+  "method": "CPM+log2 for counts, raw FPKM for rat; per-gene z-score across cohort; mean of gene z-scores; Mann-Whitney U two-sided normal approximation",
+  "gene_sets": {
+    "core3": [
+      "KEAP1",
+      "PGAM5",
+      "AIFM1"
+    ],
+    "core4": [
+      "KEAP1",
+      "PGAM5",
+      "AIFM1",
+      "NFE2L2"
+    ]
+  },
+  "urls": {
+    "gse174409_counts": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE174nnn/GSE174409/suppl/GSE174409_human_Opioid_filtered_2020.csv.gz",
+    "gse174409_meta": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE174nnn/GSE174409/matrix/GSE174409_series_matrix.txt.gz",
+    "gse182321_counts": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE182nnn/GSE182321/suppl/GSE182321_Raw_counts_matrix_UTHBC.csv.gz",
+    "gse182321_meta": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE182nnn/GSE182321/matrix/GSE182321_series_matrix.txt.gz",
+    "gse117319_fpkm": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE117nnn/GSE117319/suppl/GSE117319_Rat_FPKM.txt.gz"
+  },
+  "regions": {
+    "GSE174409_NAc": {
+      "label": "human NAc discovery",
+      "n_total": 40,
+      "sets": {
+        "core3": {
+          "n_exposed": 20,
+          "n_control": 20,
+          "mean_exposed": -0.3609,
+          "mean_control": 0.3609,
+          "delta_control_minus_exposed": 0.7219,
+          "p_mwu_two_sided": 0.0006536629671158916
+        },
+        "core4": {
+          "n_exposed": 20,
+          "n_control": 20,
+          "mean_exposed": -0.2514,
+          "mean_control": 0.2514,
+          "delta_control_minus_exposed": 0.5028,
+          "p_mwu_two_sided": 0.0017021498338632287
+        }
+      }
+    },
+    "GSE174409_DLPFC": {
+      "label": "human DLPFC discovery",
+      "n_total": 40,
+      "sets": {
+        "core3": {
+          "n_exposed": 20,
+          "n_control": 20,
+          "mean_exposed": -0.1179,
+          "mean_control": 0.1179,
+          "delta_control_minus_exposed": 0.2357,
+          "p_mwu_two_sided": 0.2792509453687378
+        },
+        "core4": {
+          "n_exposed": 20,
+          "n_control": 20,
+          "mean_exposed": -0.0809,
+          "mean_control": 0.0809,
+          "delta_control_minus_exposed": 0.1618,
+          "p_mwu_two_sided": 0.3437645971341302
+        }
+      }
+    },
+    "GSE182321_BA9": {
+      "label": "human BA9 validation",
+      "n_total": 41,
+      "sets": {
+        "core3": {
+          "n_exposed": 27,
+          "n_control": 14,
+          "mean_exposed": -0.1062,
+          "mean_control": 0.2049,
+          "delta_control_minus_exposed": 0.3111,
+          "p_mwu_two_sided": 0.08326451666355043
+        },
+        "core4": {
+          "n_exposed": 27,
+          "n_control": 14,
+          "mean_exposed": -0.0645,
+          "mean_control": 0.1244,
+          "delta_control_minus_exposed": 0.1889,
+          "p_mwu_two_sided": 0.3090410844045759
+        }
+      }
+    },
+    "GSE117319_rat_microglia": {
+      "label": "rat microglia negative control",
+      "n_total": 8,
+      "sets": {
+        "core3": {
+          "n_exposed": 4,
+          "n_control": 4,
+          "mean_exposed": -0.2723,
+          "mean_control": 0.2723,
+          "delta_control_minus_exposed": 0.5446,
+          "p_mwu_two_sided": 0.3864762307712328
+        },
+        "core4": {
+          "n_exposed": 4,
+          "n_control": 4,
+          "mean_exposed": -0.2694,
+          "mean_control": 0.2694,
+          "delta_control_minus_exposed": 0.5388,
+          "p_mwu_two_sided": 0.24821307898992356
+        }
+      }
+    }
+  }
+}

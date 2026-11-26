@@ -1,0 +1,3 @@
+mean_exposed	mean_control	delta_control_minus_exposed	hodges_lehmann_control_minus_exposed	U	p	n_exposed	n_control	set	stratum	note
+-0.3609397557769534	0.3609397557769538	0.7218795115539072	0.7930570108208949	74.0	0.0006868221882035613	20	20	core3	GSE174409_NAc	post hoc sensitivity reproducing the original protocol's primary test
+-0.25140265726537203	0.25140265726537225	0.5028053145307443	0.5838566287080329	84.0	0.001782375537505441	20	20	core4	GSE174409_NAc	post hoc sensitivity reproducing the original protocol's primary test
