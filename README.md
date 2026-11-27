@@ -32,7 +32,7 @@ python scripts/verify_manuscript.py
 sha256sum -c REPRODUCIBILITY/MANIFEST.sha256
 ```
 
-Expected: `independent_check.py` reports 26/26 passed; `full_analysis.py` regenerates JSON/TSVs; `make_figure.py` regenerates `figure1.png`; `verify_manuscript.py` reports 121/121 consistency checks passed; MANIFEST verifies all files.
+Expected: `independent_check.py` reports 26/26 passed; `full_analysis.py` regenerates JSON/TSVs; `make_figure.py` regenerates `figure1.png`; `verify_manuscript.py` reports 124/124 consistency checks passed; MANIFEST verifies all files.
 
 ## Software
 

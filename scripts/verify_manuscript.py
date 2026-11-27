@@ -87,6 +87,13 @@ for r in J["nrf2_target_corr_nac_core3"]:
     num(f"NAc NRF2 {r['gene']} rho", r["rho"], ".3f")
     num(f"NAc NRF2 {r['gene']} q", r["q_bh"], ".2e" if r["q_bh"] < 0.001 else ".3g")
 
+# BA9 NRF2 target singled out in the manuscript.
+for r in J["nrf2_target_corr_ba9_core3"]:
+    if r["gene"] == "GCLC":
+        num("BA9 GCLC rho", r["rho"], ".3f")
+        num("BA9 GCLC p", r["p"], ".3g")
+        num("BA9 GCLC q", r["q_bh"], ".3g")
+
 # Confounder-adjusted models in NAc.
 for r in J["nac_confounder_adjusted_models"]:
     num(f"adj model {r['model']} beta", r["beta_exposed"], ".3f")
@@ -114,7 +121,7 @@ for bad in ["pre-specified", "available on request", "upon acceptance"]:
     chk(f"forbidden phrase '{bad}'", bad, expected=False)
 chk("author has no MD/PhD/MS title", bool(re.search(r"\b(MD|PhD|MS)\b", raw)), expected=False)
 chk("repository URL present", "github.com/yyx-4113/oxeiptosis-core-score-opioid-exposure" in raw)
-chk("tag present", "v1.0.0" in raw)
+chk("tag present", "v1.0.1" in raw)
 chk("independent verification stated", "26/26" in raw)
 
 failed = [x for x in results if not x[0]]

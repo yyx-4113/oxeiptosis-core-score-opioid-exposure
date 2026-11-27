@@ -239,7 +239,7 @@
       "adj_r2": 0.07484173349154244,
       "set": "core3",
       "contrast": "DLPFC minus NAc score",
-      "interpretation": "negative beta = stronger exposure effect in NAc"
+      "interpretation": "positive beta = stronger exposure association in NAc (DLPFC minus NAc contrast)"
     },
     {
       "beta_exposed": 0.35976943587135646,
@@ -252,7 +252,7 @@
       "adj_r2": 0.11602989491829718,
       "set": "core4",
       "contrast": "DLPFC minus NAc score",
-      "interpretation": "negative beta = stronger exposure effect in NAc"
+      "interpretation": "positive beta = stronger exposure association in NAc (DLPFC minus NAc contrast)"
     }
   ],
   "gene_level_nac": [

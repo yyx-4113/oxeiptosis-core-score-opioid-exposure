@@ -379,7 +379,7 @@ def main():
     for sname in SETS:
         r = ols_exposed(d, delta[sname])
         r.update({"set": sname, "contrast": "DLPFC minus NAc score",
-                  "interpretation": "negative beta = stronger exposure effect in NAc"})
+                  "interpretation": "positive beta = stronger exposure association in NAc (DLPFC minus NAc contrast)"})
         inter_rows.append(r)
     out["region_interaction_paired"] = inter_rows
 
