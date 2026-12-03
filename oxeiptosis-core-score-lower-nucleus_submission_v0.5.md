@@ -214,7 +214,7 @@ Not applicable.
 
 ### Availability of data and materials
 
-The dataset(s) supporting the conclusions of this article are available in the public GitHub repository at https://github.com/yyx-4113/oxeiptosis-core-score-opioid-exposure under tag `v1.0.1`, with a SHA-256 MANIFEST; source data are available in NCBI GEO under accessions GSE174409, GSE182321, GSE117319, GSE225158 and GSE233278. The analysis scripts, the prespecified validation plan (`VALIDATION_PLAN.md`), all derived tables and the independent verification scripts are included in the repository. The repository URL and tag were verified before submission.
+The dataset(s) supporting the conclusions of this article are available in the public GitHub repository at https://github.com/yyx-4113/oxeiptosis-core-score-opioid-exposure under tag `v1.1.0`, with a SHA-256 MANIFEST; source data are available in NCBI GEO under accessions GSE174409, GSE182321, GSE117319, GSE225158 and GSE233278. The analysis scripts, the prespecified validation plan (`VALIDATION_PLAN.md`), all derived tables and the independent verification scripts are included in the repository. The repository URL and tag were verified before submission.
 
 ### Competing interests
 
