@@ -1,0 +1,114 @@
+{
+ "assays": {
+  "keys": [
+   "RNA",
+   "SCT",
+   "alra",
+   "integrated"
+  ],
+  "dinfo": {
+   "ERR": "AttributeError:'Group' object has no attribute 'shape'"
+  }
+ },
+ "meta.data": {
+  "keys": [
+   "Age",
+   "DOB",
+   "Date.of.sacrifice",
+   "Drug.history",
+   "Monkey",
+   "Pair",
+   "Sex",
+   "Treatment",
+   "Weight",
+   "_index",
+   "bcbio_id",
+   "celltype1",
+   "celltype2",
+   "celltype3",
+   "condition",
+   "integrated_snn_res.1",
+   "integrated_snn_res.2",
+   "miQC.keep",
+   "miQC.probability",
+   "nCount_RNA",
+   "nCount_SCT",
+   "nFeature_RNA",
+   "nFeature_SCT",
+   "orig.ident",
+   "percent.ribomt",
+   "scds.hybrid_score",
+   "scds.keep",
+   "seurat_clusters"
+  ],
+  "dinfo": {
+   "ERR": "AttributeError:'Group' object has no attribute 'shape'"
+  }
+ },
+ "cell.names": {
+  "keys": [
+   "ERR:AttributeError:'Dataset' object has no attribute 'keys'"
+  ],
+  "dinfo": {
+   "shape": [
+    12171
+   ],
+   "dtype": "object",
+   "chunks": [
+    1024
+   ]
+  }
+ },
+ "active.ident": {
+  "keys": [
+   "levels",
+   "values"
+  ],
+  "dinfo": {
+   "ERR": "AttributeError:'Group' object has no attribute 'shape'"
+  }
+ },
+ "assays/RNA": {
+  "keys": [
+   "counts",
+   "data",
+   "features",
+   "misc"
+  ],
+  "dinfo": {
+   "ERR": "AttributeError:'Group' object has no attribute 'shape'"
+  }
+ },
+ "assays/RNA/counts": {
+  "keys": [
+   "data",
+   "indices",
+   "indptr"
+  ],
+  "dinfo": {
+   "ERR": "AttributeError:'Group' object has no attribute 'shape'"
+  }
+ },
+ "assays/RNA/counts/data": {
+  "keys": [
+   "ERR:AttributeError:'Dataset' object has no attribute 'keys'"
+  ],
+  "dinfo": {
+   "shape": [
+    10328135
+   ],
+   "dtype": "float64",
+   "chunks": [
+    1024
+   ]
+  }
+ },
+ "assays/RNA/counts/features": {
+  "keys": [
+   "ERR:KeyError:\"Unable to synchronously open object (object 'features' doesn't exist)\""
+  ],
+  "dinfo": {
+   "ERR": "KeyError:\"Unable to synchronously open object (object 'features' doesn't exist)\""
+  }
+ }
+}

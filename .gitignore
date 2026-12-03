@@ -1,0 +1,9 @@
+# Large source-data caches (download from the URLs recorded in the README/plan).
+results/_cache_validation/*.h5ad
+results/_cache_validation/*.h5Seurat
+results/_cache_validation/*.gz
+
+# Generated submission artifacts (kept locally, not part of the analysis deposit).
+output/
+submission_package_*/
+*.zip

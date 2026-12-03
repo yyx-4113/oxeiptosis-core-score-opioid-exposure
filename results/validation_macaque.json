@@ -1,0 +1,44 @@
+{
+  "cohort": "GSE233278",
+  "source": "rhesus macaque NAc snRNA-seq",
+  "geo": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE233278",
+  "publication": "Phan et al., Nat Commun 2024, PMID 38296993",
+  "status": "EXPLORATORY_VALIDATION_PRESPECIFIED",
+  "plan": "results/_cache_validation/VALIDATION_PLAN.md",
+  "n_cells": 12171,
+  "n_animals": 8,
+  "n_exposed": 4,
+  "n_control": 4,
+  "normalisation": "cell counts -> animal pseudobulk CPM -> log2(CPM+1) -> gene-wise z -> mean",
+  "gene_mapping": "identical SYMBOL in Macaca mulatta (verified in deposited features)",
+  "primary": [
+    {
+      "set": "core3",
+      "n_control": 4,
+      "n_exposed": 4,
+      "U": 0.0,
+      "p_exact": 0.02857142857142857,
+      "hodges_lehmann_control_minus_exposed": -1.0616106627214663,
+      "ci95_low": -2.3684948862506006,
+      "ci95_high": -0.18704159864116385,
+      "ols_beta_exposed": 1.0889320005935663,
+      "ols_p": 0.025833789393633042,
+      "ols_ci95_low": 0.18367513136338054,
+      "ols_ci95_high": 1.994188869823752
+    },
+    {
+      "set": "core4",
+      "n_control": 4,
+      "n_exposed": 4,
+      "U": 0.0,
+      "p_exact": 0.02857142857142857,
+      "hodges_lehmann_control_minus_exposed": -1.1782885470624234,
+      "ci95_low": -1.9793902669365158,
+      "ci95_high": -0.15550734356418766,
+      "ols_beta_exposed": 1.1228686761563882,
+      "ols_p": 0.008604784946815273,
+      "ols_ci95_low": 0.4065015232613193,
+      "ols_ci95_high": 1.8392358290514572
+    }
+  ]
+}

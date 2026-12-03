@@ -1,6 +1,8 @@
 # Reproduction package
 
-Manuscript: *Oxeiptosis core score is lower in the nucleus accumbens in opioid use disorder: an exploratory transcriptomic re-analysis* (v0.2).
+Manuscript: *A lower oxeiptosis core score in one human nucleus accumbens cohort is not reproduced in prespecified single-nucleus orthogonality checks: an exploratory re-analysis* (v0.5).
+
+**Version 1.1.0** adds the two prespecified single-nucleus orthogonality checks and their robustness statistics. The validation was specified in a written project-internal plan before any validation score was computed, but was not externally preregistered. Both validation cohorts failed to reproduce the discovery direction; see the manuscript for the full interpretation.
 
 **Status.** Unregistered, exploratory re-analysis. The pilot preceded the formal analysis; no preregistration timestamp exists. All inference is post hoc. See `../oxeiptosis-core-score-opioid-exposure_protocol_v0.1.md` and the "Analysis plan and deviations" section of the manuscript.
 
@@ -18,6 +20,21 @@ Manuscript: *Oxeiptosis core score is lower in the nucleus accumbens in opioid u
 - `../results/*.tsv` — derived tables (primary, gene-level, sensitivity, baseline, MWU, interaction, correlations, confounder-adjusted models).
 - `../results/figure1.png` — Figure 1.
 - `../results/_cache/` — cached GEO matrices and Ensembl marker map. **Required** for offline reproduction; `full_analysis.py` does not download data.
+
+### Orthogonal validation (added in v1.1.0)
+
+- `../results/_cache_validation/VALIDATION_PLAN.md` — analysis plan written before any validation statistic was computed; includes a documented erratum correcting an internal sign convention.
+- `../results/_cache_validation/VALIDATION_TIMELINE.md` — chronological record distinguishing prespecification from result-driven changes.
+- `../scripts/validation_human.py` — human dorsal-striatum snRNA-seq pseudobulk score (GSE225158, CELLxGENE h5ad).
+- `../scripts/validation_macaque.py` — rhesus-macaque NAc snRNA-seq pseudobulk score (GSE233278), reading only required HDF5 datasets via HTTP Range.
+- `../scripts/validation_macaque_robust.py` — exact permutation, mid-p, paired sign test, leave-one-out and per-gene robustness checks.
+- `../scripts/validation_heterogeneity_tost.py` — TOST equivalence and cross-cohort heterogeneity, with SEs recovered from t-based CIs using model-specific df.
+- `../scripts/verify_validation_independent.py` — independent recomputation of the human validation (does not import the analysis script).
+- `../scripts/verify_validation_manuscript.py` — consistency audit of all validation numbers in manuscript v0.5.
+- `../results/validation_human.json`, `../results/validation_human_pseudobulk.tsv`, `../results/validation_human_cellclass.tsv` — human validation outputs.
+- `../results/validation_macaque.json`, `../results/validation_macaque_pseudobulk.tsv`, `../results/validation_macaque_robustness.json`, `../results/validation_heterogeneity_tost.json` — macaque validation and robustness outputs.
+- `../results/_cache_validation/human_dorsal_striatum.h5ad` is **not** deposited (873 MB); download from the CELLxGENE URL recorded in `VALIDATION_PLAN.md`. The macaque object is read remotely from GEO via HTTP Range; no 2 GB file needs to be downloaded.
+
 - `requirements.txt` — pinned software versions.
 - `MANIFEST.sha256` — SHA-256 checksums of all deposited files.
 - `CITATION.cff`, `LICENSE`, `GITHUB_DEPOSIT_SOP.md`, `author_verification_statement.md` — repository metadata and SOP.
@@ -29,10 +46,17 @@ python scripts/independent_check.py
 python scripts/full_analysis.py
 python scripts/make_figure.py
 python scripts/verify_manuscript.py
+# Orthogonal validation (needs internet for the macaque HDF5 range reads):
+python scripts/validation_human.py        # requires the CELLxGENE h5ad in results/_cache_validation/
+python scripts/validation_macaque.py      # reads the GEO h5Seurat via HTTP Range (~14 min)
+python scripts/validation_macaque_robust.py
+python scripts/validation_heterogeneity_tost.py
+python scripts/verify_validation_independent.py
+python scripts/verify_validation_manuscript.py
 sha256sum -c REPRODUCIBILITY/MANIFEST.sha256
 ```
 
-Expected: `independent_check.py` reports 26/26 passed; `full_analysis.py` regenerates JSON/TSVs; `make_figure.py` regenerates `figure1.png`; `verify_manuscript.py` reports 124/124 consistency checks passed; MANIFEST verifies all files.
+Expected: `independent_check.py` 26/26; `verify_manuscript.py` 124/124; `verify_validation_independent.py` 8/8; `verify_validation_manuscript.py` 44/44; MANIFEST verifies all deposited files. The validation scripts regenerate the `validation_*.json`/`.tsv` outputs; small last-digit differences can occur if library versions differ from the pins.
 
 ## Software
 
@@ -46,8 +70,10 @@ Python 3.13; NumPy 2.5.4; SciPy 1.18.1; pandas 3.1.1; statsmodels 0.15.0; matplo
 
 ## Caveats
 
-- Source data are public, de-identified GEO datasets (GSE174409, GSE182321, GSE117319). No new human or animal data were generated.
+- Source data are public, de-identified GEO datasets (GSE174409, GSE182321, GSE117319, GSE225158, GSE233278). No new human or animal data were generated.
 - The oxeiptosis score is a transcriptional proxy. It does not measure AIFM1 Ser116 phosphorylation, AIFM1 localisation or cell death.
+- The two validation cohorts did not reproduce the discovery direction. The human check is inconclusive; the macaque check shows complete separation in the opposite direction but its p value is fixed by n=4 per group. Neither is evidence for or against oxeiptosis activation.
+- Validation group sizes are small (6/6 human donors; 4/4 macaques). All validation inference is descriptive.
 - OUD is not equivalent to perioperative opioid-induced hyperalgesia; no remifentanil transcriptome was available.
 - Sample order is perfectly collinear with exposure within GSE174409 regions; unmeasured processing-order drift cannot be excluded.
 - Results are hypothesis-generating and require wet-laboratory validation.

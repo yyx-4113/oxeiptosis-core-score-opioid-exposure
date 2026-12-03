@@ -8,7 +8,7 @@ authors:
     affiliation: "The Second Affiliated Hospital of Fujian University of Traditional Chinese Medicine"
     orcid: "https://orcid.org/0009-0004-9698-6552"
 repository-code: "https://github.com/yyx-4113/oxeiptosis-core-score-opioid-exposure"
-version: v1.0.1
+version: v1.1.0
 license: MIT
 keywords:
   - oxeiptosis
@@ -20,6 +20,9 @@ keywords:
 abstract: >-
   Unregistered exploratory transcriptomic re-analysis of public opioid-exposure
   datasets testing whether the KEAP1-PGAM5-AIFM1 oxeiptosis-core score differs
-  between OUD and comparison subjects in human postmortem brain. The package
-  includes scripts, derived tables, figure, raw GEO cache, checksums and an
-  independent numerical verification script.
+  between OUD and comparison subjects in human postmortem brain. Version 1.1.0
+  adds two prespecified single-nucleus orthogonality checks (human dorsal
+  striatum GSE225158 and rhesus macaque NAc GSE233278), robustness statistics,
+  a validation analysis plan and chronology, and independent verification
+  scripts. The package includes all scripts, derived tables, figure, checksums
+  and verification tooling.

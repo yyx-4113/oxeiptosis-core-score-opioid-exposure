@@ -1,0 +1,41 @@
+{
+  "analysis": "TOST equivalence and cross-cohort heterogeneity (versioned recomputation)",
+  "date": "2026-12-04",
+  "human_tost": {
+    "beta": 0.13492410324647458,
+    "se": 0.20303544260931433,
+    "df": 6,
+    "ci95": [
+      -0.3618857274767228,
+      0.6317339339696719
+    ],
+    "margin_0.3_p": 0.2236241217396885,
+    "margin_0.5_p": 0.06113775318079603,
+    "ci_excludes_discovery": true,
+    "hl_ci_excludes_discovery": false
+  },
+  "heterogeneity": {
+    "entries": [
+      {
+        "cohort": "GSE174409_NAc_bulk",
+        "beta": -0.657600201146503,
+        "se": 0.19924749018156807
+      },
+      {
+        "cohort": "GSE225158_human_sn",
+        "beta": 0.13492410324647458,
+        "se": 0.20303544260931433
+      },
+      {
+        "cohort": "GSE233278_macaque_sn",
+        "beta": 1.0889320005935663,
+        "se": 0.36995892140805586
+      }
+    ],
+    "pooled_beta_random_effects": -0.09401077182461687,
+    "Q": 19.496305750076303,
+    "df": 2,
+    "p": 5.840244076757263e-05
+  },
+  "note": "SE recovered from t-based 95% CIs using model-specific df (not 1.96). Descriptive only; assay scales differ."
+}

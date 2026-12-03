@@ -1,0 +1,106 @@
+{
+ "assays/RNA/features": {
+  "shape": [
+   22138
+  ],
+  "dtype": "object",
+  "chunks": [
+   1024
+  ],
+  "sample": [
+   "b'PGBD2'",
+   "b'ZNF692'",
+   "b'ZNF672'",
+   "b'SH3BP5L'",
+   "b'TRIM58'"
+  ]
+ },
+ "assays/RNA/features/ids": {
+  "ERR": "KeyError:'Unable to synchronously open object (message type not found)'"
+ },
+ "assays/RNA/features/names": {
+  "ERR": "KeyError:'Unable to synchronously open object (message type not found)'"
+ },
+ "assays/RNA/counts/indices": {
+  "shape": [
+   10328135
+  ],
+  "dtype": "int32",
+  "chunks": [
+   2048
+  ]
+ },
+ "assays/RNA/counts/indptr": {
+  "shape": [
+   12172
+  ],
+  "dtype": "int32",
+  "chunks": [
+   2048
+  ]
+ },
+ "meta.data/Treatment": {
+  "shape": [
+   12171
+  ],
+  "dtype": "object",
+  "chunks": [
+   1024
+  ],
+  "sample": [
+   "b'morphine'",
+   "b'morphine'",
+   "b'morphine'",
+   "b'morphine'",
+   "b'morphine'"
+  ]
+ },
+ "meta.data/Monkey": {
+  "shape": [
+   12171
+  ],
+  "dtype": "object",
+  "chunks": [
+   1024
+  ],
+  "sample": [
+   "b'S1'",
+   "b'S1'",
+   "b'S1'",
+   "b'S1'",
+   "b'S1'"
+  ]
+ },
+ "meta.data/Pair": {
+  "shape": [
+   12171
+  ],
+  "dtype": "object",
+  "chunks": [
+   1024
+  ],
+  "sample": [
+   "b'B'",
+   "b'B'",
+   "b'B'",
+   "b'B'",
+   "b'B'"
+  ]
+ },
+ "meta.data/orig.ident": {
+  "shape": [
+   12171
+  ],
+  "dtype": "object",
+  "chunks": [
+   1024
+  ],
+  "sample": [
+   "b'S1_1'",
+   "b'S1_1'",
+   "b'S1_1'",
+   "b'S1_1'",
+   "b'S1_1'"
+  ]
+ }
+}

@@ -1,0 +1,201 @@
+{
+  "note": "macaque n=4v4; paired A-D structure; exact MWU p=0.0286 is theoretical minimum (2/70); paired sign-test p=0.125 and LOO p=0.057 are also structural minima for n=4, NOT evidence of instability",
+  "results": {
+    "core3": {
+      "unpaired_mwu_p": 0.02857142857142857,
+      "HL_control_minus_exposed": -1.0616106627214663,
+      "permutation_p_70": 0.02857142857142857,
+      "permutation_mid_p": 0.014285714285714285,
+      "n_permutations": 70,
+      "paired_diffs_exposed_minus_control": [
+        0.22157047454982876,
+        1.4273146639542298,
+        2.3684948862506006,
+        0.33834797761960356
+      ],
+      "paired_sign_test_p": 0.125,
+      "paired_signflip_p": 0.125,
+      "paired_n_positive": 4,
+      "leave_one_animal_out": [
+        {
+          "dropped": "S1",
+          "HL": -0.8662267217206582,
+          "p": 0.05714285714285714
+        },
+        {
+          "dropped": "S2",
+          "HL": -0.8662267217206582,
+          "p": 0.05714285714285714
+        },
+        {
+          "dropped": "S3",
+          "HL": -1.0616106627214663,
+          "p": 0.05714285714285714
+        },
+        {
+          "dropped": "S4",
+          "HL": -1.1206592531444277,
+          "p": 0.05714285714285714
+        },
+        {
+          "dropped": "S5",
+          "HL": -0.8828313207869166,
+          "p": 0.05714285714285714
+        },
+        {
+          "dropped": "S6",
+          "HL": -1.2948790347836432,
+          "p": 0.05714285714285714
+        },
+        {
+          "dropped": "S7",
+          "HL": -1.1033948151900952,
+          "p": 0.05714285714285714
+        },
+        {
+          "dropped": "S8",
+          "HL": -1.2530948823150143,
+          "p": 0.05714285714285714
+        }
+      ],
+      "leave_one_pair_out": [
+        {
+          "dropped_pair": "A",
+          "n_positive": 3,
+          "p_sign": 0.25
+        },
+        {
+          "dropped_pair": "B",
+          "n_positive": 3,
+          "p_sign": 0.25
+        },
+        {
+          "dropped_pair": "C",
+          "n_positive": 3,
+          "p_sign": 0.25
+        },
+        {
+          "dropped_pair": "D",
+          "n_positive": 3,
+          "p_sign": 0.25
+        }
+      ],
+      "per_gene": {
+        "log2cpm_KEAP1": {
+          "HL": -0.7092460485592604,
+          "p": 0.34285714285714286
+        },
+        "log2cpm_PGAM5": {
+          "HL": -0.3589473511619585,
+          "p": 0.2
+        },
+        "log2cpm_AIFM1": {
+          "HL": -0.39298015311521173,
+          "p": 0.2
+        },
+        "log2cpm_NFE2L2": {
+          "HL": -0.6198420942845919,
+          "p": 0.11428571428571428
+        }
+      }
+    },
+    "core4": {
+      "unpaired_mwu_p": 0.02857142857142857,
+      "HL_control_minus_exposed": -1.1782885470624234,
+      "permutation_p_70": 0.02857142857142857,
+      "permutation_mid_p": 0.014285714285714285,
+      "n_permutations": 70,
+      "paired_diffs_exposed_minus_control": [
+        0.15550734356418766,
+        1.3684679430218194,
+        1.9793902669365158,
+        0.9881091511030275
+      ],
+      "paired_sign_test_p": 0.125,
+      "paired_signflip_p": 0.125,
+      "paired_n_positive": 4,
+      "leave_one_animal_out": [
+        {
+          "dropped": "S1",
+          "HL": -1.1666232325765584,
+          "p": 0.05714285714285714
+        },
+        {
+          "dropped": "S2",
+          "HL": -0.945595112526757,
+          "p": 0.05714285714285714
+        },
+        {
+          "dropped": "S3",
+          "HL": -0.9997744655888925,
+          "p": 0.05714285714285714
+        },
+        {
+          "dropped": "S4",
+          "HL": -1.3568026285359545,
+          "p": 0.05714285714285714
+        },
+        {
+          "dropped": "S5",
+          "HL": -0.9997744655888925,
+          "p": 0.05714285714285714
+        },
+        {
+          "dropped": "S6",
+          "HL": -1.392405105087132,
+          "p": 0.05714285714285714
+        },
+        {
+          "dropped": "S7",
+          "HL": -1.3568026285359545,
+          "p": 0.05714285714285714
+        },
+        {
+          "dropped": "S8",
+          "HL": -1.1899538615482883,
+          "p": 0.05714285714285714
+        }
+      ],
+      "leave_one_pair_out": [
+        {
+          "dropped_pair": "A",
+          "n_positive": 3,
+          "p_sign": 0.25
+        },
+        {
+          "dropped_pair": "B",
+          "n_positive": 3,
+          "p_sign": 0.25
+        },
+        {
+          "dropped_pair": "C",
+          "n_positive": 3,
+          "p_sign": 0.25
+        },
+        {
+          "dropped_pair": "D",
+          "n_positive": 3,
+          "p_sign": 0.25
+        }
+      ],
+      "per_gene": {
+        "log2cpm_KEAP1": {
+          "HL": -0.7092460485592604,
+          "p": 0.34285714285714286
+        },
+        "log2cpm_PGAM5": {
+          "HL": -0.3589473511619585,
+          "p": 0.2
+        },
+        "log2cpm_AIFM1": {
+          "HL": -0.39298015311521173,
+          "p": 0.2
+        },
+        "log2cpm_NFE2L2": {
+          "HL": -0.6198420942845919,
+          "p": 0.11428571428571428
+        }
+      }
+    }
+  }
+}
