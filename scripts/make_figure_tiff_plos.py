@@ -9,12 +9,22 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from PIL import Image
 
 BASE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(BASE / "scripts"))
 from full_analysis import CACHE, RES, SETS, build_human_df, scores_from_logcpm
 
-plt.rcParams.update({"font.size": 9, "axes.titlesize": 10, "axes.labelsize": 9})
+# PLOS ONE figure rules: Arial/Times 8-12 pt, 300-600 dpi, width <=2250 px,
+# RGB (8 bit/channel), file named Fig1.tif.
+plt.rcParams.update({
+    "font.family": "Arial",
+    "font.size": 9,
+    "axes.titlesize": 9,
+    "axes.labelsize": 9,
+    "xtick.labelsize": 8,
+    "ytick.labelsize": 8,
+})
 
 df1, lc1, gi1, row1, s1 = build_human_df(CACHE / "gse174409_counts.gz", CACHE / "gse174409_meta.gz", "id", None)
 df2, lc2, gi2, row2, s2 = build_human_df(CACHE / "gse182321_counts.gz", CACHE / "gse182321_meta.gz", "symbol", None)
@@ -23,7 +33,7 @@ nac = scores_from_logcpm(lc1[:, :40], row1, s1[:40], SETS["core3"], "id")
 dlpfc = scores_from_logcpm(lc1[:, 40:], row1, s1[40:], SETS["core3"], "id")
 ba9 = scores_from_logcpm(lc2, row2, s2, SETS["core3"], "symbol")
 
-fig, axes = plt.subplots(1, 2, figsize=(9.2, 3.6), gridspec_kw={"width_ratios": [1.25, 1]})
+fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.9), gridspec_kw={"width_ratios": [1.25, 1]})
 
 ax = axes[0]
 groups = [
@@ -43,7 +53,6 @@ for i, (label, sc, exp) in enumerate(groups):
     ax.text(x0 + 1, np.min(sc) - 0.75, "OUD", ha="center", fontsize=8)
     ax.text(x0 + 0.5, np.max(sc) + 0.05, label, ha="center", fontsize=8, va="bottom")
 ax.set_ylabel("Core3 score (gene-wise z, mean)")
-ax.set_title("A. Core3 score by cohort and region", pad=26)
 ax.set_xticks([])
 ax.spines[["top", "right"]].set_visible(False)
 
@@ -57,10 +66,17 @@ ax.axvline(0, color="#888780", lw=0.8, ls="--")
 ax.set_yticks(y)
 ax.set_yticklabels(labels, fontsize=8)
 ax.invert_yaxis()
-ax.set_xlabel("Adjusted β (OUD vs control)")
-ax.set_title("B. Adjusted effect estimates (95% CI)")
+ax.set_xlabel("Adjusted beta (OUD vs control)")
 ax.spines[["top", "right"]].set_visible(False)
 
 fig.tight_layout()
-fig.savefig(RES / "figure1.tiff", dpi=300, bbox_inches="tight", pil_kwargs={"compression": "tiff_lzw"})
-print("saved", RES / "figure1.tiff")
+raw = RES / "_figure1_rgba.tmp.tif"
+fig.savefig(raw, dpi=300, bbox_inches="tight", pil_kwargs={"compression": "tiff_lzw"})
+# Matplotlib emits RGBA when any artist has alpha; PLOS accepts RGB only.
+im = Image.open(raw).convert("RGBA")
+bg = Image.new("RGBA", im.size, "white")
+bg.alpha_composite(im)
+out = RES / "Fig1.tif"
+bg.convert("RGB").save(out, format="TIFF", dpi=(300, 300), compression="tiff_lzw")
+raw.unlink()
+print("saved", out)

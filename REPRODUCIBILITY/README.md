@@ -2,7 +2,9 @@
 
 Manuscript: *A lower oxeiptosis core score in one human nucleus accumbens cohort is not reproduced in prespecified single-nucleus orthogonality checks: an exploratory re-analysis* (v0.5).
 
-**Version 1.1.1** is the PLOS ONE submission deposit: it supersedes v1.1.0, whose SHA-256 MANIFEST did not match 16 deposited files (the sync helper uploaded CRLF working-tree bytes while git blobs are LF). v1.1.1 uploads index blob bytes instead; all 79 checksums were verified against the tag tree. The manuscript in this version uses the unstructured abstract required by PLOS ONE; all numbers and claims are unchanged from v1.1.0.
+**Version 1.1.2** is the PLOS ONE submission deposit: it adds `results/Fig1.tif` (RGB, 300 dpi, 2136 × 836 px, Arial 8–9 pt, filename/citation/caption aligned to "Fig 1") and removes the duplicated figure caption. The sync helper now uploads git-index blobs rather than CRLF working-tree bytes.
+
+**Version 1.1.1** superseded v1.1.0, whose SHA-256 MANIFEST did not match 16 deposited files (the sync helper uploaded CRLF working-tree bytes while git blobs are LF). v1.1.1 uploaded index blob bytes instead; all 84 checksums were verified against the tag tree. The manuscript uses the unstructured abstract required by PLOS ONE; all numbers and claims are unchanged from v1.1.0.
 
 **Version 1.1.0** added the two prespecified single-nucleus orthogonality checks and their robustness statistics. The validation was specified in a written project-internal plan before any validation score was computed, but was not externally preregistered. Both validation cohorts failed to reproduce the discovery direction; see the manuscript for the full interpretation.
 
@@ -20,7 +22,9 @@ Manuscript: *A lower oxeiptosis core score in one human nucleus accumbens cohort
 - `../scripts/verify_manuscript.py` — checks that rounded numbers in the manuscript match the JSON outputs (consistency audit only; not independent verification).
 - `../results/full_analysis.json` — single source of truth for all reported statistics.
 - `../results/*.tsv` — derived tables (primary, gene-level, sensitivity, baseline, MWU, interaction, correlations, confounder-adjusted models).
-- `../results/figure1.png` — Figure 1.
+- `../results/figure1.png` — source figure (not uploaded).
+- `../scripts/make_figure_tiff_plos.py` — submission figure builder; writes `../results/Fig1.tif` to PLOS ONE specifications.
+- `../results/Fig1.tif` — submission Figure 1 (PLOS ONE-compliant RGB TIFF).
 - `../results/_cache/` — cached GEO matrices and Ensembl marker map. **Required** for offline reproduction; `full_analysis.py` does not download data.
 
 ### Orthogonal validation (added in v1.1.0)
@@ -48,6 +52,7 @@ Manuscript: *A lower oxeiptosis core score in one human nucleus accumbens cohort
 python scripts/independent_check.py
 python scripts/full_analysis.py
 python scripts/make_figure.py
+python scripts/make_figure_tiff_plos.py   # PLOS-compliant Fig1.tif
 python scripts/verify_manuscript.py
 # Orthogonal validation (needs internet for the macaque HDF5 range reads):
 python scripts/validation_human.py        # requires the CELLxGENE h5ad in results/_cache_validation/

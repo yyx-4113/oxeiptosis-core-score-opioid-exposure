@@ -106,10 +106,10 @@ def main():
                             r.font.name = "Times New Roman"; r.font.size = Pt(10)
             continue
         # Figure image placeholder.
-        m = re.match(r"!\[Figure 1\]\((.+?)\)", s)
+        m = re.match(r"!\[(?:Figure|Fig)\s*1\]\((.+?)\)", s)
         if m:
             img = BASE / m.group(1)
-            hi = BASE / "results" / "figure1.tiff"
+            hi = BASE / "results" / "Fig1.tif"
             if hi.exists():
                 img = hi
             if img.exists():

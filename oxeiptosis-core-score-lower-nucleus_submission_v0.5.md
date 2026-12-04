@@ -78,7 +78,7 @@ During manuscript preparation, a large language model-based assistant (WorkBuddy
 
 ### Primary comparisons
 
-The eight comparisons are shown in Table 1 and Figure 1. In NAc, OUD was associated with lower core3 (β = −0.658, 95% CI −1.063 to −0.253; p = 0.00227; q = 0.00967) and lower core4 (β = −0.461, 95% CI −0.747 to −0.175; p = 0.00242; q = 0.00967). In BA9, core3 showed a same-direction nominal association (β = −0.515, 95% CI −0.954 to −0.075; p = 0.0230) that did not survive eight-test FDR (q = 0.0612); core4 was not significant (β = −0.350, p = 0.0737, q = 0.147). DLPFC estimates were imprecise and null (core3 β = −0.150, p = 0.528, q = 0.538; core4 β = −0.101, p = 0.538, q = 0.538). The rat microglia comparison was null but uninformative (core3 control-minus-morphine Δ = 0.585, Hodges–Lehmann = 0.221, U = 5, p = 0.486, q = 0.538; core4 Δ = 0.560, U = 4, p = 0.343, q = 0.538), with a point estimate in the same direction as the human finding.
+The eight comparisons are shown in Table 1 and Fig 1. In NAc, OUD was associated with lower core3 (β = −0.658, 95% CI −1.063 to −0.253; p = 0.00227; q = 0.00967) and lower core4 (β = −0.461, 95% CI −0.747 to −0.175; p = 0.00242; q = 0.00967). In BA9, core3 showed a same-direction nominal association (β = −0.515, 95% CI −0.954 to −0.075; p = 0.0230) that did not survive eight-test FDR (q = 0.0612); core4 was not significant (β = −0.350, p = 0.0737, q = 0.147). DLPFC estimates were imprecise and null (core3 β = −0.150, p = 0.528, q = 0.538; core4 β = −0.101, p = 0.538, q = 0.538). The rat microglia comparison was null but uninformative (core3 control-minus-morphine Δ = 0.585, Hodges–Lehmann = 0.221, U = 5, p = 0.486, q = 0.538; core4 Δ = 0.560, U = 4, p = 0.343, q = 0.538), with a point estimate in the same direction as the human finding.
 
 **Table 1. Eight exploratory comparisons.** β is the OLS exposure coefficient (human); Δ is control-minus-exposed mean difference (rat). q is BH across all eight tests.
 
@@ -93,9 +93,9 @@ The eight comparisons are shown in Table 1 and Figure 1. In NAc, OUD was associa
 | GSE117319 rat microglia | core3 | 4/4 | Δ = 0.585 (HL 0.221) | 0.486 | 0.538 |
 | GSE117319 rat microglia | core4 | 4/4 | Δ = 0.560 (HL 0.201) | 0.343 | 0.538 |
 
-![Figure 1](results/figure1.png)
+![Fig 1](results/Fig1.tif)
 
-**Figure 1.** Oxeiptosis core3 score across cohorts and regions. (A) Core3 score distributions by cohort and region; red points are observed group means. (B) Adjusted exposure coefficients with 95% confidence intervals for the six human comparisons.
+**Fig 1.** Oxeiptosis core3 score across cohorts and regions. (A) Core3 score distributions by cohort and region; red points are observed group means. (B) Adjusted exposure coefficients with 95% confidence intervals for the six human comparisons.
 
 ### Baseline characteristics and protocol-faithful sensitivity
 
@@ -207,7 +207,7 @@ Not applicable.
 
 ### Availability of data and materials
 
-The dataset(s) supporting the conclusions of this article are available in the public GitHub repository at https://github.com/yyx-4113/oxeiptosis-core-score-opioid-exposure under tag `v1.1.1`, with a SHA-256 MANIFEST; source data are available in NCBI GEO under accessions GSE174409, GSE182321, GSE117319, GSE225158 and GSE233278. The analysis scripts, the prespecified validation plan (`VALIDATION_PLAN.md`), all derived tables and the independent verification scripts are included in the repository. The repository URL and tag were verified before submission.
+The dataset(s) supporting the conclusions of this article are available in the public GitHub repository at https://github.com/yyx-4113/oxeiptosis-core-score-opioid-exposure under tag `v1.1.2`, with a SHA-256 MANIFEST; source data are available in NCBI GEO under accessions GSE174409, GSE182321, GSE117319, GSE225158 and GSE233278. The analysis scripts, the prespecified validation plan (`VALIDATION_PLAN.md`), all derived tables and the independent verification scripts are included in the repository. The repository URL and tag were verified before submission.
 
 ### Competing interests
 
@@ -258,5 +258,3 @@ Yongxin Yang, Department of Anesthesiology, The Second Affiliated Hospital of Fu
 **Additional file 1.** Protocol v0.1 (`oxeiptosis-core-score-opioid-exposure_protocol_v0.1.md`).
 
 **Additional file 2.** Baseline characteristics (`results/baseline.tsv`).
-
-**Figure 1.** Oxeiptosis core3 score across cohorts and regions. (A) Core3 score distributions by cohort and region; red points are observed group means. (B) Adjusted exposure coefficients with 95% confidence intervals for the six human comparisons.
