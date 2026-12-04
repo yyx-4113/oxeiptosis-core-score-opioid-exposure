@@ -2,6 +2,10 @@
 results/_cache_validation/*.h5ad
 results/_cache_validation/*.h5Seurat
 results/_cache_validation/*.gz
+# Small GEO SOFT metadata files are deposited so the dependency-light
+# independent verifier can be run without downloading the 873 MB h5ad.
+!results/_cache_validation/GSE225158_family.soft.gz
+!results/_cache_validation/GSE233278_family.soft.gz
 
 # Generated submission artifacts (kept locally, not part of the analysis deposit).
 output/

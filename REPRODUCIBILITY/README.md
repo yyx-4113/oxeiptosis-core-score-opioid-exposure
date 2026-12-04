@@ -2,13 +2,15 @@
 
 Manuscript: *A lower oxeiptosis core score in one human nucleus accumbens cohort is not reproduced in prespecified single-nucleus orthogonality checks: an exploratory re-analysis* (v0.5).
 
-**Version 1.1.0** adds the two prespecified single-nucleus orthogonality checks and their robustness statistics. The validation was specified in a written project-internal plan before any validation score was computed, but was not externally preregistered. Both validation cohorts failed to reproduce the discovery direction; see the manuscript for the full interpretation.
+**Version 1.1.1** is the PLOS ONE submission deposit: it supersedes v1.1.0, whose SHA-256 MANIFEST did not match 16 deposited files (the sync helper uploaded CRLF working-tree bytes while git blobs are LF). v1.1.1 uploads index blob bytes instead; all 79 checksums were verified against the tag tree. The manuscript in this version uses the unstructured abstract required by PLOS ONE; all numbers and claims are unchanged from v1.1.0.
+
+**Version 1.1.0** added the two prespecified single-nucleus orthogonality checks and their robustness statistics. The validation was specified in a written project-internal plan before any validation score was computed, but was not externally preregistered. Both validation cohorts failed to reproduce the discovery direction; see the manuscript for the full interpretation.
 
 **Status.** Unregistered, exploratory re-analysis. The pilot preceded the formal analysis; no preregistration timestamp exists. All inference is post hoc. See `../oxeiptosis-core-score-opioid-exposure_protocol_v0.1.md` and the "Analysis plan and deviations" section of the manuscript.
 
 ## File map
 
-- `../oxeiptosis-core-score-lower-nucleus_v0.2.md` — current manuscript source.
+- `../oxeiptosis-core-score-lower-nucleus_submission_v0.5.md` — current manuscript source (PLOS ONE unstructured abstract).
 - `../oxeiptosis-core-score-reduced-nucleus_v0.1.md` — superseded draft (retained for audit only; do not cite numbers from it).
 - `../oxeiptosis-core-score-opioid-exposure_protocol_v0.1.md` — protocol/pilot note (supplementary file).
 - `../scripts/pilot_core_score.py` — exploratory first-pass script (superseded).
@@ -29,7 +31,8 @@ Manuscript: *A lower oxeiptosis core score in one human nucleus accumbens cohort
 - `../scripts/validation_macaque.py` — rhesus-macaque NAc snRNA-seq pseudobulk score (GSE233278), reading only required HDF5 datasets via HTTP Range.
 - `../scripts/validation_macaque_robust.py` — exact permutation, mid-p, paired sign test, leave-one-out and per-gene robustness checks.
 - `../scripts/validation_heterogeneity_tost.py` — TOST equivalence and cross-cohort heterogeneity, with SEs recovered from t-based CIs using model-specific df.
-- `../scripts/verify_validation_independent.py` — independent recomputation of the human validation (does not import the analysis script).
+- `../scripts/verify_validation_independent.py` — independent recomputation of the human validation from the h5ad (does not import the analysis script; needs `anndata` and `statsmodels`).
+- `../scripts/verify_validation_independent_soft.py` — dependency-light independent recomputation using GEO SOFT labels for donor exposure and the exported pseudobulk table; needs only NumPy/pandas/SciPy. Uses the deposited `GSE225158_family.soft.gz` instead of the 873 MB h5ad.
 - `../scripts/verify_validation_manuscript.py` — consistency audit of all validation numbers in manuscript v0.5.
 - `../results/validation_human.json`, `../results/validation_human_pseudobulk.tsv`, `../results/validation_human_cellclass.tsv` — human validation outputs.
 - `../results/validation_macaque.json`, `../results/validation_macaque_pseudobulk.tsv`, `../results/validation_macaque_robustness.json`, `../results/validation_heterogeneity_tost.json` — macaque validation and robustness outputs.
@@ -51,7 +54,8 @@ python scripts/validation_human.py        # requires the CELLxGENE h5ad in resul
 python scripts/validation_macaque.py      # reads the GEO h5Seurat via HTTP Range (~14 min)
 python scripts/validation_macaque_robust.py
 python scripts/validation_heterogeneity_tost.py
-python scripts/verify_validation_independent.py
+python scripts/verify_validation_independent.py        # optional; needs anndata + statsmodels
+python scripts/verify_validation_independent_soft.py   # dependency-light equivalent, 8/8
 python scripts/verify_validation_manuscript.py
 sha256sum -c REPRODUCIBILITY/MANIFEST.sha256
 ```

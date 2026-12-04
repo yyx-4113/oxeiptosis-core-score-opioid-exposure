@@ -47,14 +47,14 @@ def main():
     ).decode().split("\0")
     files = [f for f in files if f]
 
-    # 3. Create a blob for each tracked file (raw LF bytes from working tree after checkout).
+    # 3. Create a blob for each tracked file from the git INDEX, not the working
+    # tree.  On Windows the working tree may have CRLF while .gitattributes
+    # normalises blobs to LF; uploading working-tree bytes desynchronises the
+    # deposited files from the SHA-256 MANIFEST (this broke tag v1.1.0).
     tree = []
     for rel in files:
-        p = BASE / rel
-        if not p.exists():
-            print("skip missing", rel)
-            continue
-        content = p.read_bytes()
+        content = subprocess.run(["git", "show", ":" + rel], cwd=BASE,
+                                 capture_output=True, check=True).stdout
         blob = api(f"/repos/{REPO}/git/blobs", "POST",
                    {"content": base64.b64encode(content).decode(), "encoding": "base64"})
         tree.append({"path": rel, "mode": "100644", "type": "blob", "sha": blob["sha"]})
